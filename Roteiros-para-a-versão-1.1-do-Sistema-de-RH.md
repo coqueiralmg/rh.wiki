@@ -1,3 +1,3 @@
 - [ ] Lista de CID na tela de cadastro de atestados
 - [ ] Relatório de funcionários por atestados: mostra em ordem decrescente, a lista de funcionário e a quantidade de atestados emitidos.
-- [ ] Painel de controle com as seguintes informações: funcionários total cadastrado, atestados total emitidos, afastamento por INSS total, médicos atendidos, funcionários por empresa cadastrado, atestados por empresa emitidos e gráfico com a evolução de emissão de atestados, seja total ou por empresas.
+- [ ] Painel de controle com as seguintes informações: funcionários total cadastrado, atestados total emitidos, afastamento por INSS total, médicos atendidos, funcionários por empresa cadastrado, atestados por empresa emitidos e gráfico com a evolução de emissão de atestados, seja total ou por empresas. Além disso, deverá mostrar informações com gráficos atualizados em tempo real, sobre a emissão de atestados.
