@@ -5,3 +5,5 @@
 - [ ] Criação de recursos de anotações e tarefas dentro do sistema administrativo, onde os dados podem ser armazenados Off Line (apenas em uma máquina) ou integrado ao servidor, podendo inclusive ser integrado ao sistema Firebase.
 
 - [ ] Exportação de listagem de todos os itens da lista para Excel
+
+- [ ] Notificação popup de segurança e atividades suspeitas do usuário
