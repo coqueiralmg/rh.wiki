@@ -1,2 +1,3 @@
 - [ ] Adição de atalhos de teclado nas telas do sistema
 - [ ] Manual do usuário do sistema
+- [ ] Executor de Query
