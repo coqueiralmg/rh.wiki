@@ -1,0 +1,4 @@
+- [ ] Otimização de queries de busca de relatórios, tornando a carga mais rápida e mais consistente
+- [ ] Paginação de relatórios (exceto nas telas de impressão)
+- [ ] Ajustes na busca de relatórios por data, adicionando "mês passado" e "ano passado".
+- [ ] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
