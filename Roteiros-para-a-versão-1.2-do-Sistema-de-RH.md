@@ -2,3 +2,4 @@
 - [ ] Paginação de relatórios (exceto nas telas de impressão)
 - [ ] Ajustes na busca de relatórios por data, adicionando "mês passado" e "ano passado".
 - [ ] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
+- [ ] Implementação da funcionalidade que permite adicionar, editar e excluir CIDs, via arquivo de importação, tanto pelo método padrão, quanto pelo método do DataSUS
