@@ -4,3 +4,4 @@
 - [ ] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
 - [ ] Implementação da funcionalidade que permite adicionar, editar e excluir CIDs, via arquivo de importação, tanto pelo método padrão, quanto pelo método do DataSUS
 - [ ] Melhorias da auditoria: restringir que os usuários não-administrativos vejam somente as suas ações e atividades na tela de auditoria.
+- [ ] Exportação de listagem de todos os itens da lista para Excel
