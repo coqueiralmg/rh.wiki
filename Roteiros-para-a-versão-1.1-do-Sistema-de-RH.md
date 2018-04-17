@@ -1,5 +1,5 @@
 - [x] Adição da funcionalidade de cálculo automático de dias afastados por atestado
 - [x] Cadastro de CID, com adição em massa e importação de arquivos por dois métodos: Padrão e Datasus
 - [x] Lista de CID na tela de cadastro de atestados
-- [ ] Relatório de funcionários por atestados: mostra em ordem decrescente, a lista de funcionário e a quantidade de atestados emitidos.
-- [ ] Painel de controle com as seguintes informações: funcionários total cadastrado, atestados total emitidos, afastamento por INSS total, médicos atendidos, funcionários por empresa cadastrado, atestados por empresa emitidos e gráfico com a evolução de emissão de atestados, seja total ou por empresas. Além disso, deverá mostrar informações com gráficos atualizados em tempo real, sobre a emissão de atestados.
+- [x] Relatório de funcionários por atestados: mostra em ordem decrescente, a lista de funcionário e a quantidade de atestados emitidos.
+- [x] Painel de controle com as seguintes informações: funcionários total cadastrado, atestados total emitidos, afastamento por INSS total, médicos atendidos, funcionários por empresa cadastrado, atestados por empresa emitidos e gráfico com a evolução de emissão de atestados, seja total ou por empresas. Além disso, deverá mostrar informações com gráficos atualizados em tempo real, sobre a emissão de atestados.
