@@ -1,3 +1,4 @@
+- [ ] Implementação de auto-salvamento de dados ao fazer cadastros.
 - [ ] Otimização de queries de busca de relatórios, tornando a carga mais rápida e mais consistente
 - [ ] Paginação de relatórios (exceto nas telas de impressão)
 - [ ] Ajustes na busca de relatórios por data, adicionando "mês passado" e "ano passado".
