@@ -7,5 +7,5 @@
 - [ ] Melhorias da auditoria: restringir que os usuários não-administrativos vejam somente as suas ações e atividades na tela de auditoria. Tornar dados de auditoria consistentes.
 - [ ] Melhorias no sistema de Firewall fazendo aplicações de IPs de lista branca, para serem utilizados tanto em sistema administrativo, quanto em sites.
 - [ ] Implementação do reCaptcha no login do sistema (usando o modo invisível sempre em IPs de lista branca e visível em IPs que não são lista branca).
-- [ ] Exportação de listagem de todos os itens da lista para Excel
+- [ ] Exportação de listagem de todos os itens da lista para Excel, CSV e PDF
 - [ ] Ajustes de CID ao cadastrar atestados
