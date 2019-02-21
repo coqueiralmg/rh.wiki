@@ -2,3 +2,4 @@
 - [ ] Melhorias gerais do código-fonte do site, aumentando a sua performance e modificando as boas práticas de desenvolvimento da plataforma CakePHP, tornando ainda mais veloz e mais seguro, e com mais facilidade de se fazer manutenção.
 - [ ] Implementação de sistema de configurações personalizadas do sistema. Serão salvos em uma base de dados não-relacional. Alterações devem afetar tanto o sistema administrativo, quanto o site.
 - [ ] Notificação popup de segurança e atividades suspeitas do usuário
+- [ ] Implantação de ordenação de busca ao fazer clica na listagem de busca
